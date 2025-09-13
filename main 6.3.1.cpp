@@ -3,7 +3,7 @@
 using namespace std;
 //This program calculates a linear equation from a set of data pairs. It finds the slope and y-intercept and shows
 //it to the user.
-//Author: Maria Psomas
+//Author: Badtothebunny
 //This function below helps calculate the y-intercept and slope for the linear equation.
 float slope (float &w, float &z, int size, float &c)
 {
@@ -58,3 +58,4 @@ int main(int argc, char** argv)
 		i++;
 	}
 }
+
